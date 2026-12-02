@@ -1,0 +1,137 @@
+{
+  "authorization": "GPT-WB-20261202-22-A",
+  "scope": "creation + initialization of the standalone repo sqlite-v1-validation (no execution)",
+  "source": {
+    "repo": "850089545-cmyk/AIteam20261129",
+    "commit": "853866373e0e3cd77e34dde56fe5299be820aef5",
+    "branch": "automation/v24-review-integration",
+    "head_verified_via_api_before_copy": true
+  },
+  "generated_from": "actual file bytes (git blob algorithm); not transcribed by hand",
+  "self_blob_note": "MIGRATION_LEDGER.json cannot contain its own blob (self-reference); its committed blob is reported from the post-push read-back instead.",
+  "migrated_code_files": [
+    {
+      "path": "automation/sqlite_v1_staging/sqlite_v1_inject.py",
+      "source_path": "automation/sqlite_v1_staging/sqlite_v1_inject.py",
+      "source_blob": "3fb6f5e01fb28bf308e70266d57d3610220ad0e4",
+      "migrated_blob": "3fb6f5e01fb28bf308e70266d57d3610220ad0e4",
+      "bytes": 52923,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/E1E2_SIMULATION_LABELING.md",
+      "source_path": "automation/sqlite_v1_staging/E1E2_SIMULATION_LABELING.md",
+      "source_blob": "8b162eab02dbea2be8effa60b2247208eb150f51",
+      "migrated_blob": "8b162eab02dbea2be8effa60b2247208eb150f51",
+      "bytes": 8259,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/frozen_ref/FROZEN_MODULE_SHA256.json",
+      "source_path": "automation/sqlite_v1_staging/frozen_ref/FROZEN_MODULE_SHA256.json",
+      "source_blob": "e99abb485b60ba80bbc1745595a3ef9e631f3d22",
+      "migrated_blob": "e99abb485b60ba80bbc1745595a3ef9e631f3d22",
+      "bytes": 2999,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/frozen_ref/ed25519_verify.py",
+      "source_path": "automation/sqlite_v1_staging/frozen_ref/ed25519_verify.py",
+      "source_blob": "8562c97e1f65b0977d2aae901cf5c9cbe551c55b",
+      "migrated_blob": "8562c97e1f65b0977d2aae901cf5c9cbe551c55b",
+      "bytes": 2855,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/frozen_ref/review_auth_ed25519.py",
+      "source_path": "automation/sqlite_v1_staging/frozen_ref/review_auth_ed25519.py",
+      "source_blob": "b37b0f2c1ad7ee093945f82d693984d7dbbffbce",
+      "migrated_blob": "b37b0f2c1ad7ee093945f82d693984d7dbbffbce",
+      "bytes": 9913,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/tests/secret_residue_scan.py",
+      "source_path": "automation/sqlite_v1_staging/tests/secret_residue_scan.py",
+      "source_blob": "64609a8dfdbd263b9d5d4393f7f909de342501e9",
+      "migrated_blob": "64609a8dfdbd263b9d5d4393f7f909de342501e9",
+      "bytes": 8064,
+      "status": "identical",
+      "note": "byte-identical to source blob"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/gate1_source_run_check.py",
+      "source_path": "automation/sqlite_v1_staging/gate1_source_run_check.py",
+      "source_blob": "fe03b29d202e8cd108eeb2ca87b9d344dc508e84",
+      "migrated_blob": "bf1f9d95660f7f19f93af33148622962f104401d",
+      "bytes": 8126,
+      "status": "adapted",
+      "note": "adapted: --expected-workflow-name mandatory; empty/whitespace/absent rejected"
+    },
+    {
+      "path": "automation/sqlite_v1_staging/tests/test_gate1_gate3_local.py",
+      "source_path": "automation/sqlite_v1_staging/tests/test_gate1_gate3_local.py",
+      "source_blob": "e21dc6c1030d265e47c2b445212b7d89eb1b7aed",
+      "migrated_blob": "8434aeef07098afb0df2c3f96e18f24b98434df9",
+      "bytes": 15588,
+      "status": "adapted",
+      "note": "adapted: default supplies workflow name; N9/N10/N11 negative scenarios added"
+    },
+    {
+      "path": ".github/workflows/sqlite-v1-validation.yml",
+      "source_path": "automation/sqlite_v1_staging/sqlite-v1-validation.yml",
+      "source_blob": "1a1524556741355e498a7bb9a3270f01ca272296",
+      "migrated_blob": "6332c38ed8f916a22a6cf2c0bc1e8c05769d9d29",
+      "bytes": 13262,
+      "status": "adapted",
+      "note": "adapted: header block only; file moved into .github/workflows/"
+    },
+    {
+      "path": ".github/workflows/sqlite-v1-crossrun-retrieval.yml",
+      "source_path": "automation/sqlite_v1_staging/sqlite-v1-crossrun-retrieval.yml",
+      "source_blob": "5a95b95c4d8fdaedef4893e5ff7ba4c4345befb3",
+      "migrated_blob": "adb902f9eb0732f268f2b390e72a4978ddb08c84",
+      "bytes": 11999,
+      "status": "adapted",
+      "note": "adapted: header block + expected_workflow_name required (default removed)"
+    }
+  ],
+  "identical_count": 6,
+  "adapted_count": 4,
+  "new_files": [
+    {
+      "path": "README.md",
+      "migrated_blob": "56a67484f4ac0a672ec2f2a813d77d6476f2b37b",
+      "bytes": 4364
+    },
+    {
+      "path": "MIGRATION_LEDGER.md",
+      "migrated_blob": "18c21f62ebcb33e3913ff3156e312a5d9e102c91",
+      "bytes": 6790
+    }
+  ],
+  "excluded": [
+    {
+      "path": "automation/sqlite_v1_staging/README.md",
+      "reason": "source-repository staging history; superseded by this repository's own README.md"
+    },
+    {
+      "path": "docs/gpt-wb-20261202-*/**",
+      "reason": "audit trail of the source repository process, cited there by commit SHA"
+    },
+    {
+      "path": "<any git history of the source repository>",
+      "reason": "22-A forbids copying the whole project and its history; provenance preserved blob-level"
+    }
+  ],
+  "known_non_change": {
+    "path": "automation/sqlite_v1_staging/sqlite_v1_inject.py",
+    "field": "BASE_COMMIT = 39470aead0b0dd43ba59dfbbaadd8372504f39be",
+    "why": "recorded cross-check constant of the code lineage (not a gate); left unchanged so the file stays byte-identical; a real run's commit SHA is read from GITHUB_SHA into evidence.json"
+  }
+}

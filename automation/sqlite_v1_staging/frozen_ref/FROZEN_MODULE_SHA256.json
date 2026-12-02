@@ -1,0 +1,36 @@
+{
+  "authorization": "GPT-WB-20261202-18 (S3 vendoring); GPT-WB-20261202-19 (P-C2 provenance correction)",
+  "base_commit": "e006e1523f5589a8a393435259b96e9ffc099a93",
+  "purpose": "SHA-locked, byte-identical vendoring of the real frozen anti-forgery reference implementation so the V1 validator imports and executes the REAL PersistentStore instead of a rewritten imitation.",
+  "identity_standard": {
+    "ruling": "GPT-WB-20261202-19 accepts the reviewed originals on branch docs/gpt-wb-20261202-07-report as the frozen-module technical identity standard (Muse 18-A path 1).",
+    "reviewed_original_commit_review_auth": "6a2c938a338550147877981e98affe4ef54f15fd (2026-12-01T20:01:04Z, docs/gpt-wb-20261202-07-report)",
+    "reviewed_original_commit_dependency": "f287b7f28c7ee134127a8bda4cc25a8a6acd2ab6 (2026-12-01T20:00:28Z, docs/gpt-wb-20261202-07-report)",
+    "reviewed_original_paths": {
+      "review_auth_ed25519.py": "docs/gpt-wb-20261202-07/antiforgery-impl/review_auth_ed25519.py (blob b37b0f2c1ad7ee093945f82d693984d7dbbffbce)",
+      "ed25519_verify.py": "docs/gpt-wb-20261202-07/antiforgery-impl/ed25519_verify.py (blob 8562c97e1f65b0977d2aae901cf5c9cbe551c55b)"
+    },
+    "evidence_boundary": "The vendored copies are byte-identical to the REVIEWED originals above. The ORIGINAL local provenance (wb-work/antiforgery-impl/) has NOT been independently verified; see docs/gpt-wb-20261202-19/S3_EVIDENCE_CORRECTION.md."
+  },
+  "frozen_source": {
+    "original_path": "wb-work/antiforgery-impl/review_auth_ed25519.py",
+    "sha256": "61655d32621dbceb349746567fd340ec7a77307afd6022e03447bb89b5cb99aa",
+    "bytes": 9913,
+    "class_used": "PersistentStore",
+    "tables": ["nonces", "idem"],
+    "pragmas_observed": ["journal_mode=WAL", "synchronous=FULL"],
+    "status": "FROZEN - not modified, not to be modified"
+  },
+  "frozen_dependency": {
+    "original_path": "wb-work/antiforgery-impl/ed25519_verify.py",
+    "sha256": "638822e892b8999fb917dd510a9add3680458aa24ba3b79a37c579ea2ab15d14",
+    "bytes": 2855,
+    "reason": "review_auth_ed25519.py imports 'ed25519_verify as ev' at module load; included byte-identically so import succeeds with no third-party dependency."
+  },
+  "vendored_copies": {
+    "review_auth_ed25519.py": "61655d32621dbceb349746567fd340ec7a77307afd6022e03447bb89b5cb99aa",
+    "ed25519_verify.py": "638822e892b8999fb917dd510a9add3680458aa24ba3b79a37c579ea2ab15d14"
+  },
+  "verification_method": "cp (byte-exact) then sha256sum and cmp against the originals; the injector re-computes the SHA at runtime and records it in evidence.json, so any drift fails validation. Identity standard and its evidence boundary: see identity_standard above (P-C2 correction, GPT-WB-20261202-19).",
+  "boundary": "The vendored files are byte-identical copies. They are NOT a modification of the frozen module. Only E1/E2 use an INSTRUMENTED COPY of the write path (mechanism-simulation); E3-E8 and Job B call the REAL PersistentStore imported from this SHA-locked copy."
+}
